@@ -6,7 +6,33 @@ All data is synthetic (written by `generate_data.py`). No real Airtel subscriber
 
 I made this project to practise Python, SQL, statistics, machine learning and some basic AI application concepts together. I have divided the work into different parts so the results can be checked separately. I also tried different methods and compared their results before selecting one.
 
+This is my capstone project for the Data Science and AI Program at E&ICT Academy, IIT Roorkee. Four files were provided with the project and I committed them without changes: `generate_data.py`, `mock_api.py`, `mock_llm.py` and `run_queries.py`. The other scripts, the SQL files, the tests and this README are my own work.
+
 ## How to run
+
+### Setup
+
+1. Use Python 3.12 or newer.
+2. Create and activate a virtual environment (optional, but it keeps the packages separate).
+
+   Windows:
+
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate
+   ```
+
+   Linux or macOS:
+
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate
+   ```
+
+3. Open a terminal in the repository root (the folder which contains `README.md`).
+4. Install the packages with the first command in the list below.
+
+### Commands
 
 Run from the repository root, in this order. No key or network is needed.
 
@@ -264,7 +290,7 @@ I created three main charts in `charts.py`.
 - Main result: `usage_change_pct` had the strongest absolute churn correlation, around -0.30.
 - Why this chart: A heatmap makes it easier to compare positive and negative correlations between multiple numerical columns.
 
-I excluded leakage features from the correlation heatmap. Otherwise, the chart could show misleading relationships which should not be used for a real prediction.
+I left `retention_offer_declined` out of the headline finding of the heatmap because it is a leakage column. It is still drawn in the matrix itself, but the title only reports the strongest link among the real features, so it does not show a misleading relationship.
 
 ### C-4. Outlier detection
 
