@@ -1,0 +1,14 @@
+# required by the brief
+.env
+data/care.db
+__pycache__/
+
+# environment and tools
+.venv/
+.idea/
+.pytest_cache/
+
+# scratch files, not part of the deliverable
+check_rag.py
+verify_all.py
+project_structure.txt
